@@ -1,0 +1,46 @@
+; Engine configuration file for Godot.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   property = value ; assign values to properties
+
+config_version=5
+
+[application]
+
+config/name="Gangster Paradise"
+config/description="Open-world GTA-style mobile game"
+config/version="0.1.0"
+config/author="salamchinglembameetei-dotcom"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.1", "Mobile")
+config/icon="res://icon.svg"
+
+[debug]
+
+gdscript/warnings/unused_variable=1
+gdscript/warnings/unused_argument=1
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/handheld_mode=true
+window/stretch/mode="viewport"
+window/stretch/aspect="ignore"
+
+[physics]
+
+physics_engine="GodotPhysics3D"
+3d/physics/solver/solver_iterations=4
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+textures/default_filters/anisotropic_filtering_level=2
+global_illumination/voxel_gi/quality=1
+environment/ssao/enabled=false
+environment/glow/enabled=true
+anti_aliasing/quality/msaa_3d=1
